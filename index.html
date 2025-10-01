@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Kontak</a></li> <!-- perbaiki ke #contact -->
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Halo, Nama Saya <span class="highlight">Mohammad Zaky</span></h1>
+      <p>NIM : 242410103091 | Mahasiswa | Informatika</p>
+      <a href="#projects" class="btn">Lihat Proyek</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>Tentang Saya</h2>
+    <div class="about-container">
+      <img src="assets/profile.jpg" alt="Profile" class="profile-pic">
+      <div class="about-text">
+        <p>Halo! Perkenalkan saya mahasiswa lalu masukkan royko</p>
+
+        <table class="biodata">
+          <tr>
+            <td><strong>Nama</strong></td>
+            <td>: Mohammad Zaky Darajathul Akbar</td>
+          </tr>
+          <tr>
+            <td><strong>NIM</strong></td>
+            <td>: 242410103091</td>
+          </tr>
+          <tr>
+            <td><strong>Umur</strong></td>
+            <td>: 20 Tahun</td>
+          </tr>
+          <tr>
+            <td><strong>Alamat</strong></td>
+            <td>: Dawuhan Grujugan Bondowoso</td>
+          </tr>
+          <tr>
+            <td><strong>No. Telepon</strong></td>
+            <td>: 0812-3456-7890</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projek Saya</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="assets/project1.jpg" alt="Project 1">
+        <h3>Project 1</h3>
+        <p>Kosong gak tau mau diisi apa.</p>
+      </div>
+      <div class="project-card">
+        <img src="assets/project2.jpg" alt="Project 2">
+        <h3>Project 2</h3>
+        <p>Sama juga gak tau mau diisi apa.</p>
+      </div>
+      <div class="project-card">
+        <img src="assets/project3.jpg" alt="Project 3">
+        <h3>Project 3</h3>
+        <p>Malas ngisif.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Kontak Saya</h2>
+    <p>Silakan isi formulir di bawah ini untuk menghubungi saya.</p>
+    
+    <form class="contact-form">
+      <label for="name">Nama</label>
+      <input type="text" id="name" name="name" placeholder="Masukkan nama anda" required>
+
+      <label for="phone">Nomor Telepon</label>
+      <input type="tel" id="phone" name="phone" placeholder="Masukkan nomor telepon" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Masukkan email anda" required>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mohammad Zaky | Dibuat dengan tangan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
